@@ -9,5 +9,35 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-210252-2F61-VegaCycleClassDegreeFormulas",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "The degree in each cycle class equals its own border size plus the appropriate opposite side size less the excluded same-color cycle class.",
+          "title": "Cycle class degrees in Vega blow-ups",
+          "value": "The formula is used to bound the cost of completing a sparse half from the other side."
+        },
+        "zh": {
+          "statement": "每个环类的度等于同色边界大小加上相应另一侧大小，再减去该侧同色环类的大小。",
+          "title": "Vega 吹胀图的环类度数",
+          "value": "使Vega 吹胀图的环类度数成为可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "César Bispo",
+          "Walner Mendonça",
+          "Guilherme Oliveira Mota"
+        ],
+        "locator": "Section 4, page 4, equation 4.1",
+        "path": "README.md",
+        "prior_credit": "César Bispo Walner Mendonça Guilherme Oliveira Mota give the stated result or question.",
+        "revision": "9ea65e316da097c04719b8738851ef3697a2cadd",
+        "sha256": "b9dcf841b1edf7d3690ef71befb9020c80370a89a96effbaac300c4bfeb78e1f"
+      },
+      "state": "preparing",
+      "target_digest": "9af7ce811fa2239577c2f05e26f7756bb84a44fb3369a58220787b12ef636a42"
+    }
+  }
 }
