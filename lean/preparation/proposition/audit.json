@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Deletion sets the corresponding center class size to zero. Natural subtraction is exact since the subtracted class belongs to the side total.",
+      "clause": "source-claim",
+      "conclusion": "For each cycle class, its degree equals its border size plus the opposing side size minus the single omitted same-color class.",
+      "definitions": "Each side total is the sum of its three cycle classes and the opposite center class.",
+      "dependencies": "The formula follows from the section two color attachment and cross-cycle rules.",
+      "hypotheses": "The map must define a blow-up. The identity uses no strict minimum-degree assumption.",
+      "nonvacuity": "The retained cycle classes are nonempty even when both possible vertices are deleted.",
+      "quantifiers": "The target treats every index, deletion choice and blow-up, then both cycle sides for each color.",
+      "scope_and_credit": "The two identities are both instances of equation four point one and neither replaces the other.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "80a060054093874151f0ae4f5267e20966f1a9034aaa9d79c2493fc33b0cef32",
+  "repository": "lean4human/L4H-20261212-210252-2F61-VegaCycleClassDegreeFormulas",
+  "reviewer_operation": "site-review-0zD39YPiAB5Elf6Vyn25w5dp3UZJrGtuixBCJYgjF9Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed edition location, frozen manuscript and exact Lean target were independently compared. Both byte digests and the actual clause strings match. For each cycle class, its degree equals its border size plus the opposing side size minus the single omitted same-color class. The two identities are both instances of equation four point one and neither replaces the other. The source location is Section 4, page 4, equation 4.1. The map must define a blow-up. The identity uses no strict minimum-degree assumption.",
+  "source_digest": "b9dcf841b1edf7d3690ef71befb9020c80370a89a96effbaac300c4bfeb78e1f",
+  "target_id": "proposition"
+}
